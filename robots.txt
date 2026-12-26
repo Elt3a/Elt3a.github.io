@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /cases/
+Disallow: /old
+
